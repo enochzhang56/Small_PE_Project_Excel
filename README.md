@@ -1,5 +1,5 @@
 # Small_PE_Project_Excel
-Private Equity Exploration Excel Project
+Private Equity Exploration Excel Project (self guided for excel practice)
 
 # Target Screen: Digital Infrastructure (Excel)
 
